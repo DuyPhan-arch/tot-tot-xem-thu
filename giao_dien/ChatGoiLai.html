@@ -1,0 +1,55 @@
+<style>
+body{margin:0}*{box-sizing:border-box}
+a{color:#0A4D45}a:hover{color:#10241F}
+.tt{min-height:100vh;display:flex;flex-direction:column;background:#fff;color:#10241F;font-family:'Be Vietnam Pro',sans-serif;font-size:16px;line-height:1.5}
+.tt :focus-visible{outline:3px solid #FF5A3C;outline-offset:2px}
+.dau{background:#0A4D45;display:flex;align-items:center;gap:36px;padding:0 max(5%,16px);height:72px;position:relative;z-index:3}
+.dau nav{display:flex;gap:4px;flex:1}
+.dau nav a,.dau .vao{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.dau nav a:hover{background:#1B6158;color:#fff}.dau nav a[aria-current]{background:#DDF1E8;color:#0A4D45}
+.dau .vao{border:1.5px solid #fff;padding:0 20px}.dau .vao[aria-current]{background:#DDF1E8;color:#0A4D45;border-color:#DDF1E8}.dau .vao:hover{background:#fff;color:#0A4D45}
+.dau details{display:none;margin-left:auto}.dau summary{list-style:none;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer}.dau summary::-webkit-details-marker{display:none}
+.dau details nav{position:absolute;left:0;right:0;top:100%;background:#0A4D45;flex-direction:column;padding:8px 16px 16px}
+@media (max-width:1000px){.dau{height:64px}.dau>nav,.dau>.vao{display:none}.dau details{display:block}}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border:0;border-radius:24px;padding:0 26px;background:#FF5A3C;color:#10241F;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:19px;text-decoration:none;cursor:pointer;white-space:nowrap}.nut:hover{background:#FF7459;color:#10241F}
+.phu{background:#fff;color:#0A4D45;border:1.5px solid #0A4D45}.phu:hover{background:#DDF1E8;color:#0A4D45}.xanh{background:#0A4D45;color:#fff}.xanh:hover{background:#10241F;color:#fff}
+.nhan{display:inline-flex;align-items:center;font-weight:600;font-size:15px;padding:6px 16px;border-radius:999px;white-space:nowrap;align-self:flex-start}
+.o{display:flex;flex-direction:column;gap:6px;min-width:0}.o label{font-size:14px;font-weight:600}
+.o input{width:100%;height:48px;border:1.5px solid #6B8079;border-radius:24px;padding:0 18px;font:400 16px 'Be Vietnam Pro',sans-serif;color:#10241F;background:#fff}
+.chan{background:#FFC93C;color:#10241F;font-weight:600;font-size:14px;text-align:center;padding:9px 16px}
+.tt{height:100vh;min-height:560px}
+.khung{flex:1;min-height:0;display:grid;grid-template-columns:360px minmax(0,1fr)}
+.ben{background:#DDF1E8;padding:32px 24px 32px max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.ben svg{width:216px;height:216px;margin:-20px 0 0 -26px}
+.ben h1{margin:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:42px;line-height:1.1;color:#0A4D45}.ben p{margin:0;font-size:17px}.ben .nut{align-self:flex-start;margin-top:8px}
+.phong{min-height:0;min-width:0;display:flex;flex-direction:column;padding:0 max(5vw,16px) 20px 40px}
+.cuon{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column-reverse}
+.thu{list-style:none;margin:0 0 auto;padding:24px 0 16px;display:flex;flex-direction:column;gap:14px}
+.thu li{display:flex;gap:8px;align-items:flex-end}
+.thu li>svg{width:56px;height:56px;flex:none;margin:0 0 -4px -8px}
+.bb{background:#DDF1E8;border-radius:18px 18px 18px 4px;padding:12px 18px;max-width:540px;min-width:0}.bb p{margin:0}
+.thu .ban{justify-content:flex-end}.ban .bb{background:#0A4D45;color:#fff;border-radius:18px 18px 4px 18px}
+.don{padding:18px 20px;max-width:640px;width:100%;display:flex;flex-direction:column;gap:12px}
+.don h2{margin:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:25px;line-height:1.2;color:#0A4D45}
+.don ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,auto);gap:12px;font-size:14px;line-height:1.4}
+.don ol li{display:block;position:relative;padding-top:20px}
+.don ol li::before{content:"";box-sizing:border-box;position:absolute;left:0;top:0;width:12px;height:12px;border-radius:50%;background:#0A4D45;border:2px solid #0A4D45}
+.don ol li:last-child::before{background:transparent}.don ol b{display:block;font-weight:600}
+.don a{font-weight:600;font-size:15px;align-self:flex-start}
+.goi{display:flex;gap:8px;padding:8px 0 12px;flex-wrap:wrap}
+.goi button{font:600 15px 'Be Vietnam Pro',sans-serif;color:#0A4D45;background:#fff;border:1.5px solid #0A4D45;border-radius:22px;height:44px;padding:0 16px;white-space:nowrap;cursor:pointer}.goi button:hover{background:#DDF1E8}
+.go{display:flex;gap:8px;margin:0}.go .o{flex:1}
+@media (max-width:820px){
+.khung{display:flex;flex-direction:column}.ben{flex:none;flex-direction:row;align-items:center;justify-content:flex-start;gap:4px;padding:6px 16px 6px 8px}.ben svg{width:48px;height:48px;margin:0}.ben h1{font-size:21px;flex:1}.ben p{display:none}.ben .nut{align-self:center;margin:0;min-height:44px;padding:0 18px;font-size:16px}
+.dau{order:-2;flex:none}.chan{order:-1;font-size:13px;padding:7px 16px}
+.phong{flex:1;padding:0 16px 16px}.thu{padding:16px 0 8px;gap:12px}.thu li>svg{display:none}
+.bb{max-width:min(300px,88%);padding:11px 15px;font-size:15px}.don{max-width:330px;padding:16px;gap:11px}.don h2{font-size:23px}
+.don ol{grid-template-columns:1fr;gap:8px}.don ol li{padding-left:22px;padding-top:0;display:flex;gap:10px;align-items:baseline}.don ol li::before{top:4px}.don ol b{width:44px;flex:none}
+.goi{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:8px 16px 12px;scrollbar-width:none}.goi button{font-size:14px;padding:0 14px;flex:none}
+.go .nut{padding:0 20px;font-size:18px}
+}
+.tt{height:auto;background:#DDF1E8}.th{background:#fff;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.th h2{margin:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:#0A4D45}.th .thu{padding:0;margin:0}.th .goi{margin-top:auto;padding:0 0 0 56px}.th .bb{padding:11px 15px;font-size:15px}.th .goi button{font-size:14px;padding:0 14px}
+.cg{display:inline-flex;gap:5px;margin-left:8px}.cg i{width:7px;height:7px;border-radius:50%;background:#0A4D45;animation:n 1.2s infinite}.cg i:nth-child(2){animation-delay:.2s}.cg i:nth-child(3){animation-delay:.4s}
+@keyframes n{0%,60%,100%{opacity:.35}30%{opacity:1}}@media (prefers-reduced-motion:reduce){.cg i{animation:none}}.tt{min-height:0}</style>
+<div class="tt"><main style="padding:56px;display:flex;flex-direction:column;gap:32px"><h1 style="margin:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:52px;line-height:1.1;color:#0A4D45">Xin số trước, chuyển nhân viên sau</h1><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px"><section class="th"><h2>Xin số để gọi lại</h2><ul class="thu"><li class="ban"><div class="bb"><p>Tiền thu hộ của tôi bị thiếu.</p></div></li><li><svg class="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" aria-hidden="true" color="#0A4D45" fill="none" stroke="#0A4D45" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(9 10) scale(.91)"><circle cx="78" cy="96" r="37" fill="#fff" stroke-width="16"/><path d="M47 118L47 149L74 134Z" stroke-width="10" fill="currentColor"/><path d="M79 33L97 6" stroke="#FF5A3C" stroke-width="21"/><g stroke="#10241F"><path d="M73 85V92M94 85V92" stroke-width="9"/></g></g></svg><div class="bb"><p>Việc này cần nhân viên kiểm tra. Bạn cho mình số điện thoại để nhân viên liên hệ lại nhé.</p></div></li></ul><div class="goi"><button type="button">Không để lại số</button></div></section><section class="th"><h2>Số chưa đúng</h2><ul class="thu"><li class="ban"><div class="bb"><p>0900 000 6</p></div></li><li><svg class="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" aria-hidden="true" color="#0A4D45" fill="none" stroke="#0A4D45" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(9 10) scale(.91)"><circle cx="78" cy="96" r="37" fill="#fff" stroke-width="16"/><path d="M47 118L47 149L74 134Z" stroke-width="10" fill="currentColor"/><path d="M79 33L97 6" stroke="#FF5A3C" stroke-width="21"/><g stroke="#10241F"><path d="M67 91V101" stroke-width="9"/><path d="M85 96H94" stroke-width="7"/></g></g></svg><div class="bb"><p>Số này chưa đủ 10 chữ số. Bạn kiểm tra rồi gửi lại giúp mình nhé.</p></div></li></ul><div class="goi"><button type="button">Không để lại số</button></div></section><section class="th"><h2>Đã chuyển nhân viên</h2><ul class="thu"><li class="ban"><div class="bb"><p>0900 000 678</p></div></li><li><svg class="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" aria-hidden="true" color="#0A4D45" fill="none" stroke="#0A4D45" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(9 10) scale(.91)"><circle cx="78" cy="96" r="37" fill="#fff" stroke-width="16"/><path d="M47 118L47 149L74 134Z" stroke-width="10" fill="currentColor"/><path d="M79 33L97 6" stroke="#FF5A3C" stroke-width="21"/><g stroke="#10241F"><path d="M60 98Q66 89 72 98M84 98Q90 89 96 98" stroke-width="6.5"/></g></g></svg><div class="bb"><p>Mình đã chuyển cho nhân viên, kèm số 0900 000 678 và nội dung chat này. Bạn không cần kể lại từ đầu đâu.</p></div></li></ul><div class="goi"><button type="button">Sửa số</button><button type="button">Kết thúc chat</button></div></section></div></main></div>

@@ -1,0 +1,46 @@
+<style>
+body{margin:0}*{box-sizing:border-box}
+a{color:#0A4D45}a:hover{color:#10241F}
+.tt{min-height:100vh;display:flex;flex-direction:column;background:#fff;color:#10241F;font-family:'Be Vietnam Pro',sans-serif;font-size:16px;line-height:1.5}
+.tt :focus-visible{outline:3px solid #FF5A3C;outline-offset:2px}
+.dau{background:#0A4D45;display:flex;align-items:center;gap:36px;padding:0 max(5%,16px);height:72px;position:relative;z-index:3}
+.dau nav{display:flex;gap:4px;flex:1}
+.dau nav a,.dau .vao{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.dau nav a:hover{background:#1B6158;color:#fff}.dau nav a[aria-current]{background:#DDF1E8;color:#0A4D45}
+.dau .vao{border:1.5px solid #fff;padding:0 20px}.dau .vao[aria-current]{background:#DDF1E8;color:#0A4D45;border-color:#DDF1E8}.dau .vao:hover{background:#fff;color:#0A4D45}
+.dau details{display:none;margin-left:auto}.dau summary{list-style:none;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer}.dau summary::-webkit-details-marker{display:none}
+.dau details nav{position:absolute;left:0;right:0;top:100%;background:#0A4D45;flex-direction:column;padding:8px 16px 16px}
+@media (max-width:1000px){.dau{height:64px}.dau>nav,.dau>.vao{display:none}.dau details{display:block}}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border:0;border-radius:24px;padding:0 26px;background:#FF5A3C;color:#10241F;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:19px;text-decoration:none;cursor:pointer;white-space:nowrap}.nut:hover{background:#FF7459;color:#10241F}
+.phu{background:#fff;color:#0A4D45;border:1.5px solid #0A4D45}.phu:hover{background:#DDF1E8;color:#0A4D45}.xanh{background:#0A4D45;color:#fff}.xanh:hover{background:#10241F;color:#fff}
+.nhan{display:inline-flex;align-items:center;font-weight:600;font-size:15px;padding:6px 16px;border-radius:999px;white-space:nowrap;align-self:flex-start}
+.o{display:flex;flex-direction:column;gap:6px;min-width:0}.o label{font-size:14px;font-weight:600}
+.o input{width:100%;height:48px;border:1.5px solid #6B8079;border-radius:24px;padding:0 18px;font:400 16px 'Be Vietnam Pro',sans-serif;color:#10241F;background:#fff}
+.chan{background:#FFC93C;color:#10241F;font-weight:600;font-size:14px;text-align:center;padding:9px 16px}
+.hop{padding-left:max(5%,16px);padding-right:max(5%,16px)}
+.tinh{background:#DDF1E8;padding-top:32px;padding-bottom:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.tinh h1{margin:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:46px;line-height:1.1;color:#0A4D45;text-wrap:balance}
+.trai{display:flex;flex-direction:column;gap:22px}
+.trai form{margin:0;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px 16px;align-items:end}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;margin-bottom:6px;font-size:14px;font-weight:600}
+.chon{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid #6B8079;border-radius:24px;background:#fff;overflow:hidden}
+.chon label{display:flex;align-items:center;justify-content:center;gap:8px;height:45px;font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
+.chon label:has(:checked){background:#0A4D45;color:#fff}.chon input{margin:0;width:16px;height:16px;accent-color:#FF5A3C}
+.trai .nut{justify-self:start}
+.phi{background:#0A4D45;color:#fff;border-radius:16px;padding:28px 32px;position:relative;display:flex;flex-direction:column;gap:6px;min-height:236px;justify-content:center}
+.phi p{margin:0;font-size:17px}.phi strong{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:76px;line-height:1;color:#FFC93C;white-space:nowrap}
+.phi dl{margin:10px 0 0;display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 24px;font-size:15px}.phi dd{margin:0;font-weight:600;text-align:right}
+.phi .bt{position:absolute;right:18px;bottom:16px;width:104px;height:104px;border-radius:16px;background:#DDF1E8}
+.duoi2{flex:1;padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:48px;align-items:start}
+.duoi2 h2{margin:0 0 10px;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:28px;line-height:1.2;color:#0A4D45}
+table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1.5px solid #DDF1E8}thead th{font-size:14px;font-weight:600;color:#41574F}tbody th{font-weight:600}
+.ghi{margin:12px 0 0;font-size:14px;color:#41574F}.hoi p{margin:0 0 16px}
+@media (max-width:1000px){
+.tinh{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:22px;padding-bottom:24px}.tinh h1{font-size:38px}
+.trai{gap:16px}.trai form{grid-template-columns:minmax(0,1fr);gap:14px}.trai .nut{justify-self:stretch}
+.phi{padding:22px 20px;min-height:0}.phi strong{font-size:60px}.phi .bt{width:76px;height:76px}
+.duoi2{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:24px}
+table{font-size:15px}th,td{padding:11px 6px 11px 0}thead th{font-size:13px;vertical-align:bottom}.hoi .nut{width:100%}
+}
+</style>
+<div class="tt"><header class="dau"><a href="TrangChu" aria-label="Về trang chủ" style="display:block;flex:none"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 516 168" role="img" aria-label="Tót Tót" style="display:block;width:148px" color="#FFFFFF" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><path d="M44 42V124Q44 148 68 148M24 82H70"/><circle cx="131" cy="115" r="33"/><path d="M132 52L150 25" stroke="#FF5A3C" stroke-width="21"/><path d="M212 42V124Q212 148 236 148M192 82H238"/><path d="M312 42V124Q312 148 336 148M292 82H338"/><circle cx="399" cy="115" r="33"/><path d="M368 137L368 168L395 153Z" stroke-width="10" fill="currentColor"/><path d="M400 52L418 25" stroke="#FF5A3C" stroke-width="21"/><path d="M486 42V124Q486 148 510 148M466 82H512"/></svg></a><nav aria-label="Menu chính"><a href="TrangChu">Trang chủ</a><a href="TraCuu">Tra cứu đơn</a><a href="DichVu" aria-current=page>Dịch vụ và phí</a><a href="HoTro">Hỗ trợ</a><a href="Chat">Chat với Tót</a></nav><a class="vao" href="DangNhap">Đăng nhập</a><details><summary aria-label="Mở menu"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Menu"><a href="TrangChu">Trang chủ</a><a href="TraCuu">Tra cứu đơn</a><a href="DichVu" aria-current=page>Dịch vụ và phí</a><a href="HoTro">Hỗ trợ</a><a href="Chat">Chat với Tót</a><a href="DangNhap">Đăng nhập</a></nav></details></header><main style="flex:1;display:flex;flex-direction:column"><section class="hop tinh"><div class="trai"><h1>Biết phí trước khi gửi</h1><form><fieldset><legend>Khu vực</legend><div class="chon"><label><input type="radio" name="kv" checked>Nội tỉnh</label><label><input type="radio" name="kv">Ngoại tỉnh</label></div></fieldset><div class="o"><label for="kg">Cân nặng (kg)</label><input id="kg" type="text" inputmode="decimal" value="2" placeholder="2" autocomplete="off"></div><button type="button" class="nut">Tính phí</button></form></div><div class="phi" aria-live="polite"><p>Phí tạm tính</p><strong>23.000đ</strong><dl><dt>1 kg đầu</dt><dd>20.000đ</dd><dt>Thêm 1 kg</dt><dd>3.000đ</dd></dl><div class="bt"><svg class="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" aria-hidden="true" color="#0A4D45" fill="none" stroke="#0A4D45" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(9 10) scale(.91)"><circle cx="78" cy="96" r="37" fill="#fff" stroke-width="16"/><path d="M47 118L47 149L74 134Z" stroke-width="10" fill="currentColor"/><path d="M79 33L97 6" stroke="#FF5A3C" stroke-width="21"/><g stroke="#10241F"><path d="M60 98Q66 89 72 98M84 98Q90 89 96 98" stroke-width="6.5"/></g></g></svg></div></div></section><section class="hop duoi2"><div><h2>Bảng phí</h2><table><thead><tr><th scope="col">Khu vực</th><th scope="col">1 kg đầu</th><th scope="col">Mỗi kg thêm</th><th scope="col">Dự kiến giao</th></tr></thead><tbody><tr><th scope="row">Nội tỉnh</th><td>20.000đ</td><td>3.000đ</td><td>[SỐ NGÀY]</td></tr><tr><th scope="row">Ngoại tỉnh</th><td>30.000đ</td><td>6.000đ</td><td>[SỐ NGÀY]</td></tr></tbody></table><p class="ghi">Giá minh họa. Ngày giao là dự kiến, chưa được đảm bảo.</p></div><div class="hoi"><h2>Phí chưa đúng?</h2><p>Kể cho Tót nghe. Việc về phí hoặc tiền thu hộ, Tót sẽ chuyển nhân viên kiểm tra.</p><a class="nut xanh" href="Chat">Hỏi Tót về phí</a></div></section></main><footer class="chan">Bé Tót đang tập giao, chưa nhận đơn thật nha!</footer></div>
