@@ -13,6 +13,9 @@ from tra_loi_mau import phien_moi, tra_loi
 GOC = Path(__file__).parent / "giao_dien"
 st.set_page_config(page_title="Tót Tót", page_icon="📦", layout="wide", initial_sidebar_state="collapsed")
 st.html("""<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Be+Vietnam+Pro:wght@400;600&display=swap');
+:root {color-scheme: light;}
+.stApp {background: #fff;}
 [data-testid="stHeader"], [data-testid="stSidebar"], [data-testid="stToolbar"] {display: none;}
 .block-container {padding: 0 !important; max-width: none !important;}
 [data-testid="stVerticalBlock"] {gap: 0;}
@@ -45,6 +48,8 @@ KHAC = {
 JS = r"""
 export default function ({ parentElement, data, setTriggerValue }) {
   let g = parentElement.querySelector('#goc');
+  // Chừa chỗ cho huy hiệu Streamlit ở góc dưới khi chạy trên mạng
+  g.classList.toggle('mang', location.hostname.endsWith('.streamlit.app') || location.hash === '#mang');
   const moi = g.dataset.ma !== data.ma;
   if (moi) {
     g.innerHTML = data.html; g.dataset.ma = data.ma;
@@ -98,9 +103,14 @@ khung = st.components.v2.component("tot_tot", html='<div id="goc"></div>', js=JS
 THANH = """<style>
 .xt{background:#10241F;color:#fff;font:400 14px/1.4 'Be Vietnam Pro',sans-serif;display:flex;flex-wrap:wrap;gap:0 16px;align-items:center;justify-content:space-between;padding:0 max(5%,16px);min-height:44px;box-sizing:border-box}
 .xt a{color:#FFC93C;font-weight:600;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
-.tt{min-height:calc(100dvh - 44px)!important}.tt:has(.khung){height:calc(100dvh - 44px)!important}
+.tt{--z:1;zoom:var(--z);min-height:calc((100dvh - 44px)/var(--z))!important}.tt:has(.khung){height:calc((100dvh - 44px)/var(--z))!important}
+@media(min-width:1281px){.xt,.tt .dau,.tt .mo,.tt .nhanh,.tt .hop,.tt .vaoo,.tt .xong,.tt .mh{padding-left:max(5%,calc(50% - 576px));padding-right:max(5%,calc(50% - 576px))}
+.mo .lon{right:max(14px,calc(50% - 626px))}.mo .hoi{right:max(390px,calc(50% - 250px));top:auto;bottom:391px}}
+@media(min-width:1600px) and (min-height:820px){.tt{--z:1.15}}
+@media(min-width:1800px) and (min-height:900px){.tt{--z:1.3}}
+@media(min-width:2300px) and (min-height:1100px){.tt{--z:1.55}}
 .tt main>div[style*="repeat(3"]{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))!important}
-@media(max-width:820px){.tt main[style*="padding:56px"]{padding:24px 16px!important}.tt main[style*="padding:56px"] h1{font-size:36px!important}.xt{flex-wrap:nowrap;font-size:13px}.tt{min-height:calc(100dvh - 58px)!important}.tt:has(.khung){height:calc(100dvh - 58px)!important}.xt{height:58px}}
+@media(max-width:820px){.mang .phong{padding-bottom:64px!important}.tt main[style*="padding:56px"]{padding:24px 16px!important}.tt main[style*="padding:56px"] h1{font-size:36px!important}.xt{flex-wrap:nowrap;font-size:13px}.tt{min-height:calc(100dvh - 58px)!important}.tt:has(.khung){height:calc(100dvh - 58px)!important}.xt{height:58px}}
 </style>"""
 S = st.session_state
 
